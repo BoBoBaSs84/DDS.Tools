@@ -4,7 +4,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="BB84.Extensions" Version="6.0.1130" />
-    <PackageVersion Include="BB84.SourceGenerators" Version="2.9.1118" />
+    <PackageVersion Include="BB84.SourceGenerators" Version="2.10.1203" />
     <PackageVersion Include="Hexa.NET.DirectXTex" Version="2.0.4" />
     <PackageVersion Include="Moq" Version="4.21.0" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.15" />
