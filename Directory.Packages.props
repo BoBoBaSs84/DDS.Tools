@@ -7,7 +7,7 @@
     <PackageVersion Include="BB84.SourceGenerators" Version="2.10.1203" />
     <PackageVersion Include="Hexa.NET.DirectXTex" Version="2.0.4" />
     <PackageVersion Include="Moq" Version="4.21.0" />
-    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
     <PackageVersion Include="Spectre.Console.Cli" Version="0.57.2" />
   </ItemGroup>
 </Project>
